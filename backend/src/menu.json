@@ -1,0 +1,153 @@
+{
+  "restaurant": {
+    "name": "Ember Bistro",
+    "tagline": "Fresh. Bold. Local."
+  },
+  "menu": [
+    {
+      "category": "Starters",
+      "items": [
+        {
+          "id": "truffle-fries",
+          "name": "Truffle Fries",
+          "price": 9.99,
+          "description": "Crispy fries tossed in truffle oil and shaved parmesan"
+        },
+        {
+          "id": "bruschetta",
+          "name": "Tomato Bruschetta",
+          "price": 11.99,
+          "description": "Toasted sourdough with heirloom tomatoes, basil, and balsamic glaze"
+        },
+        {
+          "id": "calamari",
+          "name": "Calamari",
+          "price": 13.99,
+          "description": "Lightly breaded calamari with marinara and lemon aioli"
+        }
+      ]
+    },
+    {
+      "category": "Burgers & Sandwiches",
+      "items": [
+        {
+          "id": "ember-burger",
+          "name": "Ember Burger",
+          "price": 16.99,
+          "description": "8oz beef patty, aged cheddar, lettuce, tomato, ember sauce",
+          "options": ["Regular", "Spicy"]
+        },
+        {
+          "id": "crispy-chicken",
+          "name": "Crispy Chicken Sandwich",
+          "price": 15.99,
+          "description": "Buttermilk fried chicken, slaw, pickles, house aioli",
+          "options": ["Regular", "Spicy"]
+        },
+        {
+          "id": "mushroom-melt",
+          "name": "Mushroom Melt",
+          "price": 14.99,
+          "description": "Sautéed wild mushrooms, gruyère, caramelized onions on brioche"
+        }
+      ]
+    },
+    {
+      "category": "Mains",
+      "items": [
+        {
+          "id": "salmon",
+          "name": "Grilled Salmon",
+          "price": 24.99,
+          "description": "Atlantic salmon, lemon butter sauce, seasonal vegetables"
+        },
+        {
+          "id": "spicy-pasta",
+          "name": "Spicy Tomato Pasta",
+          "price": 17.99,
+          "description": "Penne in spicy tomato sauce, fresh basil, pecorino romano"
+        },
+        {
+          "id": "ribeye",
+          "name": "Ribeye Steak",
+          "price": 38.99,
+          "description": "12oz dry-aged ribeye, herb butter, roasted garlic mashed potatoes",
+          "options": ["Rare", "Medium Rare", "Medium", "Well Done"]
+        }
+      ]
+    },
+    {
+      "category": "Sides",
+      "items": [
+        {
+          "id": "mashed-potatoes",
+          "name": "Mashed Potatoes",
+          "price": 6.99,
+          "description": "Creamy mashed potatoes with roasted garlic and chives"
+        },
+        {
+          "id": "side-salad",
+          "name": "Side Salad",
+          "price": 5.99,
+          "description": "Mixed greens, cherry tomatoes, cucumber, house vinaigrette"
+        },
+        {
+          "id": "onion-rings",
+          "name": "Onion Rings",
+          "price": 6.99,
+          "description": "Thick-cut onion rings in crispy beer batter"
+        }
+      ]
+    },
+    {
+      "category": "Drinks",
+      "items": [
+        {
+          "id": "lemonade",
+          "name": "Lemonade",
+          "price": 4.99,
+          "description": "House-made lemonade with mint",
+          "options": ["Regular", "Strawberry", "Mango"]
+        },
+        {
+          "id": "iced-tea",
+          "name": "Iced Tea",
+          "price": 3.99,
+          "description": "Freshly brewed black or green tea",
+          "options": ["Black", "Green", "Peach"]
+        },
+        {
+          "id": "sparkling-water",
+          "name": "Sparkling Water",
+          "price": 2.99,
+          "description": "San Pellegrino sparkling mineral water",
+          "options": ["Small", "Large"]
+        },
+        {
+          "id": "craft-soda",
+          "name": "Craft Soda",
+          "price": 3.99,
+          "description": "House craft sodas",
+          "options": ["Cola", "Ginger Beer", "Root Beer", "Orange Cream"]
+        }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "items": [
+        {
+          "id": "lava-cake",
+          "name": "Lava Cake",
+          "price": 9.99,
+          "description": "Warm chocolate cake with molten center, vanilla ice cream"
+        },
+        {
+          "id": "cheesecake",
+          "name": "Cheesecake",
+          "price": 8.99,
+          "description": "Classic NY cheesecake with seasonal berry compote"
+        }
+      ]
+    }
+  ]
+}

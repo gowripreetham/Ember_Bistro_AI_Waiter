@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+frontend/.env
+backend/.env
+
+# Expo / React Native
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+frontend/expo-env.d.ts
+frontend/.metro-health-check*
+frontend/ios/
+frontend/android/
+
+# OS / IDE
+.DS_Store
+*.pem
+.idea/
+.vscode/
+
+# Logs & debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# Build artifacts
+*.tsbuildinfo
